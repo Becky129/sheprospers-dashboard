@@ -65,7 +65,7 @@ days = [
    "Boaz told Ruth not to glean in any other field but to stay close to his maidens (2:8).",
    "He charged the young men not to touch her, and told her to drink from their vessels when thirsty (2:9).",
    "She fell on her face and asked, “Why have I found grace in thine eyes, that thou shouldest take knowledge of me, seeing I am a stranger?” (2:10).",
-   "Boaz said it had been “fully shewed” to him what she had done for her mother-in-law, and how she had left her father, mother and homeland (2:11).",
+   "Boaz said, “It hath fully been shewed me, all that thou hast done unto thy mother in law,” and how she had left her father, mother and homeland (2:11).",
    "He blessed her in the name of the LORD God of Israel, “under whose wings thou art come to trust” (2:12).",
    "At mealtime he invited her to eat bread, and handed her parched corn. “She did eat, and was sufficed, and left” (2:14).",
    "He told his young men to let her glean even among the sheaves, and to “let fall also some of the handfuls of purpose for her” (2:15–16)."],
