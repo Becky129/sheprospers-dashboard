@@ -125,7 +125,7 @@ people = [
  ("Hophni and Phinehas","Eli’s sons; priests of the LORD at Shiloh","1:3"),
  ("Samuel","Hannah’s son; “asked of the LORD”; ministered before the LORD","1:20; 2:18"),
 ]
-meta=dict(kicker="A 10-Day Devotional", title="Asked of the LORD", sub="The Story of Hannah",
+meta=dict(who='Hannah went up year after year, wept, and did not eat (1:7). She was misunderstood even while she prayed (1:13–14). If you are waiting on God for something you long for, this study walks with you through her story.', kicker="A 10-Day Devotional", title="Asked of the LORD", sub="The Story of Hannah",
  tag=("For this child I prayed; and the LORD hath<br>given me my petition which I asked of him.","1 Samuel 1:27"),
  scope="These ten days walk through Hannah’s story in 1 Samuel 1 and 2, a few verses a day.",
  people_title="People in Hannah’s Story", people_col="1 Samuel",

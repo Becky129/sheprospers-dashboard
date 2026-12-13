@@ -140,7 +140,7 @@ people = [
  ("David","Son of Jesse; the book ends with his name","4:17, 22"),
 ]
 
-meta=dict(kicker="A 10-Day Devotional", title="Redeemed", sub="Through the Book of Ruth",
+meta=dict(who='Naomi lost her husband and both her sons, and came home saying, “I went out full, and the LORD hath brought me home again empty” (1:21). Ruth left her father, her mother and her homeland for a people she had not known (2:11). If you are grieving, starting over, or walking beside someone who is, this study walks with you through their story.', kicker="A 10-Day Devotional", title="Redeemed", sub="Through the Book of Ruth",
  tag=("Thy people shall be my people,<br>and thy God my God.","Ruth 1:16"),
  scope="These ten days walk through all four chapters of Ruth in order, about eight verses a day.",
  people_title="People in the Book of Ruth", people_col="Ruth",

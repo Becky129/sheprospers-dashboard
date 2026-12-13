@@ -150,7 +150,7 @@ people = [
  ("Zeresh","Haman’s wife","5:10, 14; 6:13"),
  ("Harbonah","Chamberlain who told the king of Haman’s gallows","7:9"),
 ]
-meta=dict(kicker="A 10-Day Devotional", title="For Such a Time", sub="Through the Book of Esther",
+meta=dict(who='Esther had neither father nor mother (2:7). She found herself in a place she had not chosen, facing a decision that could cost her life (4:11, 16). If you are standing at a hard decision, or stepping into a role you never planned for, this study walks with you through her story.', kicker="A 10-Day Devotional", title="For Such a Time", sub="Through the Book of Esther",
  tag=("Who knoweth whether thou art come<br>to the kingdom for such a time as this?","Esther 4:14"),
  scope="These ten days walk through all ten chapters of Esther in order, about one chapter a day.",
  people_title="People in the Book of Esther", people_col="Esther",
